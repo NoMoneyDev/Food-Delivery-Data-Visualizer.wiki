@@ -1,5 +1,5 @@
-| week 1 | Fix the proposal                        |
+| Weeks |               Plans        |
 |--------|-----------------------------------------|
-|        | Collect my datas and change it into csv |
-|        |                                         |
-|        |                                         |
+|   week 1      | Fix the proposal  |
+|       |Collect my datas and change it into csv |
+                                     |
