@@ -1,10 +1,10 @@
-* ## [Home][home]
-   * [Main Features][main]
-   * [System Requirement][sys]
-   * [Data Source][src]
-   * [Installation][install]
-   * [Files][file]
-* ## [Weekly Plan][plan]
+* # [Home][home]
+   * ## [Main Features][main]
+   * ## [System Requirement][sys]
+   * ## [Data Source][src]
+   * ## [Installation][install]
+   * ## [Files][file]
+* # [Weekly Plan][plan]
 
 
 [home]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki/Home
