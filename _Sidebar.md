@@ -9,10 +9,10 @@
 
 
 [home]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki/Home
-[main]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#main-features
-[sys]:  https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#system-requirements
-[src]:  https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#data-source
-[install]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#installation
-[file]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#files
+[main]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#files%EF%B8%8F
+[sys]:  https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#files%EF%B8%8F
+[src]:  https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#files%EF%B8%8F
+[install]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#files%EF%B8%8F
+[file]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#files%EF%B8%8F
 
 [plan]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki/Weekly-Plan
