@@ -6,4 +6,4 @@
 |               | Work on other tabs appearances  |                   
 |   Week 3      | Work on the functionality of every tab |
 |         | Rewrite README and other documents |
-                 
+|         | Write wiki in the github |                 
