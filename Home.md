@@ -15,7 +15,7 @@ This program lets user be able to : <br>
 ## System Requirements⚙️
 
 * Python >= 3.12
-* Other packages in requirement.txt
+* Other packages in [requirement.txt](https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/blob/main/requirements.txt)
 
 ---
 
