@@ -4,8 +4,8 @@
    * ## [System Requirement⚙️][sys]
    * ## [Data Sourceℹ️][src]
    * ## [Installation🔧][install]
-   * ## [Files][file]
-* # [Weekly Plan🗃️][plan]
+   * ## [Files🗃️][file]
+* # [Weekly Plan📅][plan]
 
 
 [home]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki/Home
