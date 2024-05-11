@@ -1,7 +1,3 @@
-Welcome to the Food Delivery Data Visualizer wiki!
-
----
-
 ## Main Features
 
 Food Data Visualizer was made to help user visualize and analyze people's behavior when choosing and ordering food.<br>
