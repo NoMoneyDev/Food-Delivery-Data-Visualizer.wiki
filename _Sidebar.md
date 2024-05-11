@@ -15,4 +15,4 @@
 [install]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#files%EF%B8%8F
 [file]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#files%EF%B8%8F
 
-[plan]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki/Weekly-Plan
+[plan]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki/Weekly-Plan📅
