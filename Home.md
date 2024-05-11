@@ -85,6 +85,18 @@ python main.py
 
 ---
 
+## Diagrams
+
+### Class Diagram
+
+![UML-ClassDiagram](https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/blob/main/Diagrams/UML-ClassDiagram.png)
+
+### Sequence Diagram
+
+![UML-SequenceDiagram](https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/blob/main/Diagrams/UML-SequenceDiagram.png)
+
+---
+
 ## Disclaimer🚨
 
 The names of the restaurants used are only for representational purposes.<br>
