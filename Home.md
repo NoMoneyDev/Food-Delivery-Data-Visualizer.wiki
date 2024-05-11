@@ -85,7 +85,7 @@ python main.py
 
 ---
 
-## Diagrams
+## Diagrams📌
 
 ### Class Diagram
 
