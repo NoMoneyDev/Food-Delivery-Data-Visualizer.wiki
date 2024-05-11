@@ -5,6 +5,7 @@
    * ## [Data Sourceℹ️][src]
    * ## [Installation🔧][install]
    * ## [Files🗃️][file]
+   * ## [Diagram📌][diagram]
 * # [Weekly Plan📅][plan]
 
 
@@ -14,5 +15,6 @@
 [src]:  https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#data-sourceℹ%EF%B8%8F
 [install]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#installation
 [file]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#files%EF%B8%8F
+[diagram]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki#diagrams📌
 
 [plan]: https://github.com/NoMoneyDev/Food-Delivery-Data-Visualizer/wiki/Weekly-Plan📅
